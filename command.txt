@@ -1,0 +1,10 @@
+#one time each project to start 'git init'
+git init
+
+#if we need to add any file then name that file if it has many files and we want to add all the below is the code,
+git add .
+
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/samiaazme/my-first-github.git
+git push -u origin main
